@@ -27,3 +27,13 @@ TruthAlert AI sits in the newsroom, listening and checking while the broadcast i
 Python · AI/NLP · OSINT · News verification · Real-time alerts
 
 > Stick near to reality.
+
+## Demo-ready notes
+
+- **Demo ready:** TruthAlert is the first demo to show. The demo screens an incoming claim before it is broadcast and separates it into **confirmed**, **unconfirmed**, and **false**, with the reason shown to the anchor/producer.
+- **LAB7 #2334 screening:** keep this reference with the demo notes as the screening example/record to check the claim against before any on-air wording is approved.
+- **Cylinder example:** a reported gas-cylinder blast in a home is not, by itself, a terror attack. Do not upgrade the cause, motive, casualties, or scale beyond what is confirmed.
+  - **Confirmed:** only facts supported by reliable sources/official confirmation.
+  - **Unconfirmed:** reported details still being checked; label them as reports, not facts.
+  - **False:** claims contradicted by evidence; do not repeat them as if they might be true.
+- **Safe wording:** say "A blast has been reported; the cause is not yet confirmed" or "Officials have not confirmed the cause" until verification is complete. Avoid "terror attack," casualty numbers, or blame until they are confirmed.
